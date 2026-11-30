@@ -31,11 +31,11 @@ requirements:
     - versioningit >=2.2.1
     - libgl-devel                    # [linux]
   run:
-    - python >=3.12
+    - python
     - pandas >=2.2.2
     - xarray
     - pyqtgraph >=0.13.3
-    - matplotlib >=3.10.6
+    - matplotlib-base >=3.10.6
     - numpy >=1.26
     - lmfit >=1.1
     - h5py >=3.11
