@@ -1,5 +1,5 @@
 {% set name = "plottr" %}
-{% set version = "0.18.2" %}
+{% set version = "0.18.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: b54201147390366d454ded71b668835a8c0995fb03a90e673f58077bc3bc1af5
+  sha256: 94aa6cf53162c4a3ac41b75d48bf6f467333220443a1535a5c2ba348d1ed48ba
 
 build:
   number: 0
@@ -27,32 +27,33 @@ requirements:
     - xorg-libxfixes  # [linux]
     - python
     - pip
-    - setuptools
-    - versioningit
+    - setuptools >=68.1
+    - versioningit >=2.2.1
     - libgl-devel                    # [linux]
   run:
     - python
-    - pandas >=0.22
+    - pandas >=2.2.2
     - xarray
-    - pyqtgraph >=0.12.1
-    - matplotlib >=3.0.0
-    - numpy >=1.12.0
-    - lmfit >=1.0
-    - h5py >=2.10.0
-    - qtpy >=1.9.0
+    - pyqtgraph >=0.13.3
+    - matplotlib-base >=3.10.6
+    - numpy >=1.26
+    - lmfit >=1.1
+    - h5py >=3.11
+    - qtpy >=2.3
+    - pyside6 >=6.10.1
     - typing_extensions >=3.7.4.3
     - packaging >=20.0
     - xhistogram >=0.3.0
-    - versioningit >=1.1.0
-  run_constrained:
-    - pyside2 >=5.12
-    - pyqt
+    - versioningit >=2.2.1
+    - watchdog >=2.3
+    - pyzmq >=25.1.1
+    - unicodeit >=0.7.5
 
 test:
-  requires:
-    - pyqt
   imports:
     - plottr
+  commands:
+    - python -c "import plottr; from pyqtgraph.Qt import QT_LIB; assert plottr.API_NAME == 'PySide6'; assert QT_LIB == 'PySide6'"
 
 about:
   home: https://github.com/toolsforexperiments/plottr
@@ -64,13 +65,13 @@ about:
     A framework for inspecting data, based on flowcharts from pyqtgraph.
     plottr's main aim is to allow the user to define custom data processing flows and plotting.
     A particular use case is data filtering and plotting.
+    This conda package supports PySide6 as its only Qt backend.
   doc_url: https://plottr.readthedocs.io/en/latest/
   dev_url: https://github.com/toolsforexperiments/plottr
 
 extra:
   recipe-maintainers:
     # GitHub IDs for maintainers of the recipe.
-    - trevormorgan
     - astafan8
     - jenshnielsen
     - wpfff
