@@ -72,7 +72,6 @@ about:
 extra:
   recipe-maintainers:
     # GitHub IDs for maintainers of the recipe.
-    - trevormorgan
     - astafan8
     - jenshnielsen
     - wpfff
