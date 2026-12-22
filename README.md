@@ -16,6 +16,7 @@ Documentation: https://plottr.readthedocs.io/en/latest/
 A framework for inspecting data, based on flowcharts from pyqtgraph.
 plottr's main aim is to allow the user to define custom data processing flows and plotting.
 A particular use case is data filtering and plotting.
+This conda package supports PySide6 as its only Qt backend.
 
 
 Current build status
