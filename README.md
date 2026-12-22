@@ -238,6 +238,5 @@ Feedstock Maintainers
 
 * [@astafan8](https://github.com/astafan8/)
 * [@jenshnielsen](https://github.com/jenshnielsen/)
-* [@trevormorgan](https://github.com/trevormorgan/)
 * [@wpfff](https://github.com/wpfff/)
 
