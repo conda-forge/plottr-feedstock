@@ -1,5 +1,5 @@
 {% set name = "plottr" %}
-{% set version = "0.18.2" %}
+{% set version = "0.18.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: b54201147390366d454ded71b668835a8c0995fb03a90e673f58077bc3bc1af5
+  sha256: 5daa90fe42cc0609599347b6f2f6c670bfa90778801d47aa1df17339673cf61b
 
 build:
   number: 0
